@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+:root {
+  --PrimaryColor: hsl(199, 100%, 33%);
+  --SecondaryColor: hsl(187, 85%, 43%);
+  --gradientColor: linear-gradient(to right, hsl(187, 85%, 43%), hsl(199, 100%, 33%));
+  --whiteColor: hsl(0, 0%, 100%);
+  --blackColor: hsl(201, 33%, 16%);
+  --textColor: hsl(240, 4%, 36%);
+  --whiteColorDeam: hsl(0, 0%, 93%);
+  --greyText: rgb(190, 190, 190);
+  --inputColor: rgb(239. 239, 239);
+  --bodyColor: rgb(240, 240, 246);
+  --cardBG: rgb(225, 225, 235);
+
+  --hoverTextColor:rgb(55,255,0);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.carousel {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background-color: #000;
+}
+
+/* List of items (slides) */
+.list {
+  display: flex;
+  flex-wrap: nowrap;
+  transition: transform 1s ease-in-out;
+}
+
+/* Styling each slide */
+.item {
+  flex: 0 0 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  transition: 1s;
+  opacity: 0;
+  position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.item.active {
+  opacity: 1;
+  position: relative;
+}
+
+.caption {
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+  color: #fff;
+}
+
+/* Arrows for navigation */
+.arrows {
+  position: absolute;
+  top: 80%;
+  right: 50%;
+  transform: translateX(50%);
+  display: flex;
+  gap: 10px;
+}
+
+.arrows button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.7);
+  color: #000;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.arrows button:hover {
+  background-color: #006A67;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* Time running indicator styling */
+.timeRunning {
+  position: absolute;
+  z-index: 1000;
+  width: 0%;
+  height: 4px;
+  background-color: white;
+  left: 0;
+  top: 0;
+  animation: runningTime 2s linear 1 forwards;
+}
+
+/* Keyframes for the time running animation */
+@keyframes runningTime {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Responsive Design */
+
+/* Medium Screens (Tablets and smaller laptops) */
+@media screen and (max-width: 992px) {
+  .arrows button {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+  }
+
+  .caption {
+    font-size: 1.5rem;
+  }
+}
+
+/* Small Screens (Mobile Devices) */
+@media screen and (max-width: 768px) {
+  .arrows {
+    top: 85%;
+  }
+
+  .arrows button {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+
+  .timeRunning {
+    height: 3px;
+  }
+
+  .caption {
+    font-size: 1.2rem;
+  }
+}
+
+/* Extra Small Screens (Very Small Devices) */
+@media screen and (max-width: 480px) {
+  .arrows {
+    gap: 5px;
+  }
+
+  .arrows button {
+    width: 40px;
+    height: 40px;
+    font-size: 14px;
+  }
+
+  .timeRunning {
+    height: 2px;
+  }
+
+  .caption {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,433 @@
+/* Basic container and section styles */
+:root {
+  --PrimaryColor: hsl(199, 100%, 33%);
+  --SecondaryColor: hsl(187, 85%, 43%);
+  --gradientColor: linear-gradient(to right, hsl(187, 85%, 43%), hsl(199, 100%, 33%));
+  --whiteColor: hsl(0, 0%, 100%);
+  --blackColor: hsl(201, 33%, 16%);
+  --textColor: hsl(240, 4%, 36%);
+  --whiteColorDeam: hsl(1, 0%, 93%);
+  --greyText: rgb(190, 190, 190);
+  --inputColor: rgb(239. 239, 239);
+  --bodyColor: rgb(240, 240, 246);
+  --cardBG: rgb(225, 225, 235);
+  --cardHover: rgb(255, 255, 225);
+
+}
+.main {
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.secTitle .title {
+  font-size: 2rem;
+  color: var(--textColor);
+  margin-bottom: 2rem;
+}
+
+.secContent {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  justify-items: center;
+}
+.main .secContent .singleDestination:hover {
+  background: var(--cardHover);
+  box-shadow: 1 4px 4px rgba(85, 85, 114, 0.549);
+  transition: 0.3s ease;
+}
+.main .secContent .singleDestination .imageDiv:hover img {
+  transform: scale(1.1);
+}
+
+.singleDestination {
+  background-color: var(--cardBG);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 100%;
+  transition: transform 0.3s ease-in-out;
+}
+
+.singleDestination:hover {
+  transform: scale(1.05);
+}
+
+.imageDiv img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+
+.cardInfo {
+  padding: 1rem;
+  color: var(--textColor);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: justify;
+}
+
+
+
+.destTitle {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--blackColor);
+}
+
+.destinationImage {
+  width: 100%;
+  height: 250px; /* Set a fixed height for consistency */
+  object-fit: cover; /* Maintain aspect ratio without distortion */
+
+}
+
+.fees span {
+  color: var(--PrimaryColor);
+}
+
+.fees h5 {
+  color: var(--PrimaryColor);
+}
+
+p {
+  color: var(--textColor);
+  line-height: 1.6;
+  
+}
+
+.btn {
+  background: var(--gradientColor);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  margin-top: 1rem;
+  color: var(--whiteColor);
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--SecondaryColor);
+}
+
+.icon {
+  margin-left: 0.5rem;
+}
+
+/* Modal Styles */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background-color: var(--whiteColor);
+  padding: 2rem;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.modalImage {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.modalTitle {
+  font-size: 1.75rem;
+  margin-top: 1.5rem;
+  color: var(--textColor);
+}
+
+.modalDescription {
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  color: var(--greyText);
+}
+
+.modalTabs {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 1rem;
+}
+
+.modalTabs button {
+  background: none;
+  border: none;
+  padding: 0.5rem;
+  font-size: 1rem;
+  color: var(--PrimaryColor);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.modalTabs button:hover {
+  color: var(--SecondaryColor);
+}
+
+.modalClose {
+  background-color: var(--PrimaryColor);
+  color: var(--whiteColor);
+  padding: 0.5rem 1.5rem;
+  margin-top: 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.modalClose:hover {
+  background-color: var(--SecondaryColor);
+}
+
+/* Modal Container */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Modal Content Box */
+.modalContent {
+  position: relative;
+  background-color: #fff;
+  max-width: 1200px;
+  max-height: 100%;
+  overflow-y: auto;  /* Enable scrolling */
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+/* Route Plan Styles */
+.routePlanList {
+  padding: 1rem;
+  text-align: left;
+ 
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.routePlanList ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Container for the Highlights List */
+.modalContentSection ul {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr 1fr;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Individual Highlight Item */
+.modalContentSection ul li {
+  background-color: #f9f9f9;
+  padding: 1.2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.modalContentSection ul li:hover {
+  background-color: #e0f7fa;
+  transform: translateX(10px); /* Slight movement effect */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Icon Styling */
+.modalContentSection ul li::before {
+  content: "✅"; /* Default checkmark icon */
+  font-size: 1.8rem;
+  color: var(--PrimaryColor);
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Highlight Text Styling */
+.modalContentSection ul li {
+  padding-left: 40px; /* Adjust for icon */
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Hover effect on the individual items */
+.modalContentSection ul li:hover {
+  background-color: #f1f1f1;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+/* Add animation for each list item */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Customize the Modal Tabs for Better Highlighting */
+.modalTabs button {
+  font-weight: bold;
+  padding: 0.6rem 1rem;
+  color: var(--PrimaryColor);
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s ease;
+}
+
+.modalTabs button:hover {
+  background-color: var(--PrimaryColor);
+  color: #fff;
+}
+
+/* Styling the modal for Highlights */
+
+
+.modalImage {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.modalClose {
+  background-color: var(--PrimaryColor);
+  color: white;
+  padding: 1rem 2rem;
+  margin-top: 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.modalClose:hover {
+  background-color: var(--SecondaryColor);
+}
+
+
+.routePlanItem {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  color: var(--textColor);
+  line-height: 1.5;
+}
+
+.routePlanItem:hover {
+  color: var(--PrimaryColor);
+  cursor: pointer;
+}
+
+.routePlanItem .routeIcon {
+  margin-right: 10px;
+  font-size: 1.3rem;
+  color: var(--SecondaryColor);
+}
+
+.routePlanItem:hover .routeIcon {
+  color: var(--PrimaryColor);
+}
+
+/* Adding smooth transitions */
+.routePlanItem {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.routePlanItem:hover {
+  transform: translateX(5px); /* Slight movement on hover */
+}
+
+/* Scrollable Content Section */
+.modalContentSection {
+  max-height: 500px; /* Max height for content */
+  overflow-y: auto;  /* Scroll bar if content overflows */
+  padding-right: 10px; /* Space for scrollbar */
+}
+
+/* Close Button */
+.modalClose {
+  background-color: red;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  .secContent {
+    grid-template-columns: 1fr;
+  }
+
+  .cardInfo {
+    text-align: left;
+  }
+
+  .modalContent {
+    width: 100%;
+  }
+
+  .modalImage {
+    height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modalContent {
+    padding: 1rem;
+  }
+
+  .modalImage {
+    height: 200px;
+  }
+}

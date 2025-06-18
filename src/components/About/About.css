@@ -1,0 +1,110 @@
+/* About.css */
+
+/* Reset some default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+  }
+  
+  /* About Container */
+  .about-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+  }
+  
+  /* About Content Layout */
+  .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* About Image */
+  .about-image {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+    overflow: hidden;
+  }
+  
+  .about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  .about-image:hover img {
+    transform: scale(1.1);
+  }
+  
+  /* About Text */
+  .about-text {
+    flex: 1;
+    min-width: 300px;
+    text-justify-content: space-between;
+  }
+  
+  .about-text h2 {
+    font-size: 2rem;
+    color:hsl(199, 100%, 33%);;
+    margin-bottom: 1rem;
+  }
+  
+  .about-text p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+  .read-more-btn {
+    background-color:hsl(199, 100%, 33%); /* Blue color */
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    border-radius: 20px;
+  }
+  
+  .read-more-btn:hover {
+    background-color: #1558b3;
+    transform: scale(1.05); /* Slightly enlarge the button */
+  }
+  
+  .read-more-btn:focus {
+    outline: none;
+  }
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .about-content {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .about-image {
+      max-width: 100%;
+    }
+  
+    .about-text h2 {
+      font-size: 1.5rem;
+    }
+  
+    .about-text p {
+      font-size: 1rem;
+    }
+  }
+  

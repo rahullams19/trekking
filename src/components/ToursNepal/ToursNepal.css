@@ -1,0 +1,149 @@
+/* Root Colors */
+:root {
+  --PrimaryColor: hsl(199, 100%, 33%);
+  --SecondaryColor: hsl(187, 85%, 43%);
+  --whiteColor: hsl(0, 0%, 100%);
+  --textColor: hsl(240, 4%, 36%);
+  --bodyColor: rgb(240, 240, 246);
+  --cardHover: rgb(255, 255, 225);
+  --gradientColor: linear-gradient(to right, hsl(187, 85%, 43%), hsl(199, 100%, 33%));
+}
+
+/* Container Styling */
+.tours-container {
+  width: 80%;
+  margin-left: 160px;
+  padding: 2rem 3rem;
+  text-align: center;
+  background-color: var(--whiteColor);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Main Title */
+.main-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--PrimaryColor);
+  letter-spacing: 2px;
+}
+
+/* Grid Layout */
+.tours-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  padding: 0 1rem;
+}
+
+/* Individual Card */
+.tour-card {
+  background: var(--whiteColor);
+  border-radius: 12px;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tour-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  background-color: var(--cardHover);
+}
+
+/* Image Styling */
+.tour-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+/* Card Content */
+.tour-content {
+  padding: 1.5rem;
+  text-align: left;
+}
+
+/* Tour Title */
+.tour-title {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: var(--PrimaryColor);
+}
+
+/* Tour Description */
+.tour-description {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Button Group for Alignment */
+.button-group {
+  margin-top: 12px;
+}
+
+/* Button Styling */
+.details-button {
+  background-color: var(--PrimaryColor);
+  color: var(--whiteColor);
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.details-button:hover {
+  background-color: var(--SecondaryColor);
+  transform: translateY(-4px);
+}
+
+/* Icon Style */
+.icon {
+  margin-left: 8px;
+  font-size: 1.3rem;  /* Adjust icon size */
+}
+
+/* Focus Effect for Accessibility */
+.details-button:focus {
+  outline: none;
+  box-shadow: 0 0 8px var(--PrimaryColor);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .main-title {
+      font-size: 2.2rem;
+  }
+
+  .tour-description {
+      font-size: 0.9rem;
+  }
+
+  .tours-container {
+      padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-title {
+      padding: 1rem;
+  }
+
+  .tour-description {
+      font-size: 0.9rem;
+  }
+}
