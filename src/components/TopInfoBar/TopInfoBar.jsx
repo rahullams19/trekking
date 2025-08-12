@@ -39,30 +39,30 @@ const TopInfoBar = () => {
         <FaWhatsapp style={iconStyle} />
         <span>
           <a
-            href="https://wa.me/9779846296805"
+            href="https://wa.me/9779800000000"
             target="_blank"
             rel="noopener noreferrer"
             style={linkStyle}
           >
-            +977 9846296805
+            +977 9800000000
           </a>
         </span>
       </div>
       <div style={infoSectionStyle}>
         <FaMapMarkerAlt style={iconStyle} />
-        <span>Lakeside, Gaurighat 06, Pokhara</span>
+        <span>abc abc abc</span>
       </div>
       <div style={infoSectionStyle}>
         <FaEnvelope style={iconStyle} />
         <span>
-          <a href="mailto:info@nepalfortreks.com" style={linkStyle}>
-            info@nepalfortreks.com
+          <a href="mailto:info@abc.com" style={linkStyle}>
+            info@abc.com
           </a>
         </span>
       </div>
       <div style={infoSectionStyle}>
         <FaPhoneAlt style={iconStyle} />
-        <span>+977 9846296805</span>
+        <span>+977 9800000000</span>
       </div>
     </div>
   );

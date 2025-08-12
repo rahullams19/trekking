@@ -34,10 +34,10 @@ export default function Contact() {
         <div className="contact-details">
           <h3>Contact Information</h3>
           <p>
-            <i className="fas fa-map-marker-alt"></i> &nbsp; Lakeside, Gaurighat 06, Pokhara
+            <i className="fas fa-map-marker-alt"></i> &bsp; abc abc abc
           </p>
           <p>
-            <i className="fas fa-phone-alt"></i> &nbsp; +977 9846296805
+            <i className="fas fa-phone-alt"></i> &nbsp; +977 xxxxxxxxxx
           </p>
           <p>
             <i className="fas fa-envelope"></i> &nbsp; info@nepalfortreks.com
